@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=fca4efe3bb373f09c8f61246e6a8b9dd19af82f7cd050e5f815b45b8e171cbb5 -->
+<!-- phil-dev source-sha256=68253579a7ee97b27c1a578779397fbd28d8108b3f4e56e3e6bf9402e07c9a25 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/field-layout-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `symfony/form` et `symfony/security-core` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent
+  les avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form`
+  `CVE-2026-151734` et `CVE-2026-149616` ; `symfony/security-core` `CVE-2026-149612`, `CVE-2026-151742` et
+  `CVE-2026-149627`.
 
 ## 0.1.0-alpha - 2026-12-08
 
